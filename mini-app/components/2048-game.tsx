@@ -164,5 +164,4 @@ export function Game2048() {
 ````
 
 mini-app/public/logo.png.todo
-````text
 <<<<<<< SEARCH
